@@ -1,0 +1,110 @@
+body {
+    margin: 0;
+    overflow: hidden;
+    background-color: #040510;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #fff;
+    user-select: none;
+    cursor: crosshair;
+}
+
+#hud {
+    position: fixed;
+    top: 18px;
+    left: 20px;
+    right: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    pointer-events: none;
+    z-index: 10;
+}
+
+.panel {
+    background: rgba(10, 14, 34, 0.75);
+    border: 1px solid rgba(0, 243, 255, 0.45);
+    box-shadow: 0 0 18px rgba(0, 243, 255, 0.18);
+    padding: 10px 18px;
+    border-radius: 10px;
+    font-size: 18px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+.panel span {
+    color: #00f3ff;
+}
+
+#hp-bar-wrap {
+    width: 180px;
+    height: 14px;
+    background: rgba(255, 255, 255, 0.12);
+    border-radius: 999px;
+    overflow: hidden;
+    margin-top: 6px;
+}
+
+#hp-bar {
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, #ff0055, #ff9900, #00ff9d);
+    transition: width 0.2s ease;
+}
+
+#overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(4, 5, 16, 0.85);
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    z-index: 20;
+    cursor: default;
+}
+
+#overlay h1 {
+    margin: 0 0 10px;
+    font-size: 44px;
+    color: #ff0055;
+    text-shadow: 0 0 22px rgba(255, 0, 85, 0.7);
+}
+
+#overlay p {
+    margin: 6px 0;
+    font-size: 20px;
+    color: #d6e4ff;
+}
+
+button {
+    margin-top: 22px;
+    padding: 13px 32px;
+    font-size: 18px;
+    font-weight: 800;
+    border: none;
+    border-radius: 10px;
+    background: #00f3ff;
+    color: #050816;
+    cursor: pointer;
+    box-shadow: 0 0 22px rgba(0, 243, 255, 0.65);
+    transition: transform 0.15s ease, background 0.15s ease;
+}
+
+button:hover {
+    background: #ffffff;
+    transform: scale(1.05);
+}
+
+#controls-hint {
+    position: fixed;
+    bottom: 14px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 13px;
+    color: rgba(214, 228, 255, 0.7);
+    background: rgba(10, 14, 34, 0.6);
+    padding: 6px 14px;
+    border-radius: 8px;
+    pointer-events: none;
+}

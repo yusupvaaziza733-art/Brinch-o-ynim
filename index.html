@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D Neon Otishma (Shooter)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="hud">
+        <div class="panel">
+            Ball: <span id="score">0</span> &nbsp;|&nbsp; Rekord: <span id="best">0</span>
+        </div>
+        <div class="panel">
+            Jon (HP): <span id="hp-text">100</span>
+            <div id="hp-bar-wrap"><div id="hp-bar"></div></div>
+        </div>
+    </div>
+
+    <div id="overlay">
+        <h1>O'YIN TUGADI</h1>
+        <p>Yakuniy ball: <strong id="final-score">0</strong></p>
+        <p>Yo'q qilingan dushmanlar: <strong id="kills">0</strong></p>
+        <button id="restart-btn">Qaytadan boshlash</button>
+    </div>
+
+    <div id="controls-hint">
+        Harakat: WASD / Strelkalar &nbsp;&bull;&nbsp; Nishon: Sichqoncha &nbsp;&bull;&nbsp; Otish: Chap tugma yoki Space
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
